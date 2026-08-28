@@ -80,7 +80,7 @@
         <maven.install.skip>true</maven.install.skip>
         <maven.deploy.skip>true</maven.deploy.skip>
         <maven.site.skip>true</maven.site.skip>
-        <graylog.version>2.2.0-alpha.5-SNAPSHOT</graylog.version>
+        <graylog.version>6.3.12</graylog.version>
     </properties>
 
     <dependencies>
